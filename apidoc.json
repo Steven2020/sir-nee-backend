@@ -1,0 +1,8 @@
+{
+  "name": "SIR-NEE API Documentation",
+  "version": "1.0.0",
+  "description": "Documentación del sistema de historial psicopedagógico",
+  "title": "API SIR-NEE",
+  "url": "http://localhost:3000/api",
+  "sampleUrl": "http://localhost:3000/api"
+}
