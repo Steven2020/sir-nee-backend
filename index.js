@@ -34,8 +34,7 @@ app.get('/', (req, res) => {
     res.send('Backend DECE corriendo correctamente.');
 });
 
-// DEFINICIÓN DE RUTAS
-// =======================================================
+
 
 // RUTA DE AUTENTICACIÓN (Login y Registro)
 app.use('/api/auth', authRoutes);
@@ -74,6 +73,7 @@ app.use('/api/admin', adminRoutes);
 app.listen(PORT, () => {
     console.log(`Servidor backend escuchando en http://localhost:${PORT}`);
 });
+
 
 
 
